@@ -1,0 +1,11 @@
+# Şifre ve ayar dosyaları
+*.env
+
+# Geçici dosyalar
+*.save
+*.tmp
+*.log
+
+# Python
+__pycache__/
+venv/
